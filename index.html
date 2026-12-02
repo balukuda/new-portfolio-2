@@ -1,0 +1,681 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balu | Portfolio Profile — Futuristic Neon 3D Glass</title>
+  <meta name="description" content="Personal Portfolio of Balu - Web Developer &amp; UI Designer. Experience futuristic Neon UI, modern Glassmorphism, 3D interactive animations, and Space Grotesk typography.">
+
+  <!-- Google Fonts: Space Grotesk (Primary Typography) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- 🌌 Full Screen Animated Galaxy Background & Glowing Space Particles -->
+  <div class="glass-bg-mesh nebula-galaxy-container" aria-hidden="true">
+    <div class="nebula-cloud nebula-core"></div>
+    <div class="nebula-cloud nebula-purple-1"></div>
+    <div class="nebula-cloud nebula-blue-1"></div>
+    <div class="nebula-cloud nebula-purple-2"></div>
+    <div class="nebula-cloud nebula-blue-2"></div>
+    <div class="nebula-cloud nebula-cyan-glow"></div>
+    <div class="nebula-cloud nebula-spiral"></div>
+    <div class="mesh-grid-overlay"></div>
+
+    <!-- 🌠 Ambient Cosmic Shooting Stars -->
+    <div class="shooting-star-container" aria-hidden="true">
+      <div class="shooting-star star-1"></div>
+      <div class="shooting-star star-2"></div>
+      <div class="shooting-star star-3"></div>
+      <div class="shooting-star star-4"></div>
+      <div class="shooting-star star-5"></div>
+      <div class="shooting-star star-6"></div>
+    </div>
+  </div>
+
+  <!-- Interactive 3D Canvas Background -->
+  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Interactive Cursor Light Follower -->
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Header / Glass Dock Navigation -->
+  <header class="header glass-dock" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-bracket">&lt;</span><span class="logo-name">Balu</span><span class="logo-bracket">/&gt;</span>
+        <span class="logo-badge">NEON // 3D</span>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Links -->
+      <nav class="navbar" id="navbar">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link nav-home active"><i class="fa-solid fa-house"></i><span>Home</span></a></li>
+          <li><a href="#about" class="nav-link nav-about"><i class="fa-solid fa-user"></i><span>About</span></a></li>
+          <li><a href="#skills" class="nav-link nav-skills"><i class="fa-solid fa-code"></i><span>Skills</span></a></li>
+          <li><a href="#projects" class="nav-link nav-projects"><i class="fa-solid fa-shapes"></i><span>Projects</span></a></li>
+          <li><a href="#contact" class="nav-link nav-contact"><i class="fa-solid fa-paper-plane"></i><span>Contact</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Switcher Button -->
+        <button id="theme-toggle" class="theme-toggle glass-btn" title="Toggle Light/Dark Glass Mode" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+
+        <!-- Direct CTA -->
+        <a href="#contact" class="btn btn-sm btn-glass nav-cta">
+          <span>Let's Connect</span>
+          <i class="fa-solid fa-arrow-right-long"></i>
+        </a>
+
+        <!-- Mobile Hamburger Menu Button -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge glass-badge">
+            <span class="status-dot"></span>
+            <span class="badge-text">STATUS: ONLINE // BALU 2026</span>
+            <span class="badge-ping"></span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="rainbow-text">Hi, I'm Balu</span>
+          </h1>
+
+          <div class="hero-role-wrapper">
+            <span class="role-prefix">I am a</span>
+            <h2 class="hero-subtitle">
+              <span class="typed-text" id="typed-text">Web Developer</span><span class="cursor">&nbsp;</span>
+            </h2>
+          </div>
+
+          <p class="hero-description">
+            Passionate frontend developer crafting futuristic, high-performance web experiences with 
+            electric neon aesthetics, frosted glassmorphism, responsive architecture, and interactive 3D graphics.
+          </p>
+
+          <!-- Quick Contact Glass Badges -->
+          <div class="hero-contact-quick">
+            <a href="mailto:balukuda4@gmail.com" class="quick-pill glass-pill" title="Send Email to Balu">
+              <i class="fa-regular fa-envelope"></i>
+              <span>balukuda4@gmail.com</span>
+            </a>
+            <a href="tel:+916300328575" class="quick-pill glass-pill" title="Call Balu">
+              <i class="fa-solid fa-phone"></i>
+              <span>+91 6300328575</span>
+            </a>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary glass-interactive">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Contact Me</span>
+              <div class="btn-shine"></div>
+            </a>
+            <a href="#projects" class="btn btn-glass glass-interactive">
+              <i class="fa-solid fa-cube"></i>
+              <span>View Works</span>
+            </a>
+            <a href="https://wa.me/916300328575?text=Hi%20Balu,%20I%20saw%20your%20portfolio!" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp glass-interactive">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="social-links">
+            <a href="mailto:balukuda4@gmail.com" class="glass-icon-btn" aria-label="Email Balu"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+916300328575" class="glass-icon-btn" aria-label="Call Balu"><i class="fa-solid fa-phone"></i></a>
+            <a href="https://github.com/balukuda" target="_blank" rel="noopener noreferrer" class="glass-icon-btn" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/balu-kuda-334273451/" target="_blank" rel="noopener noreferrer" class="glass-icon-btn" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- 3D Profile Visual Stage -->
+        <div class="hero-image-wrapper">
+          <div class="stage-3d">
+            <div class="holo-core-glow"></div>
+
+            <!-- Profile Glass Card with 3D Tilt -->
+            <div class="profile-card glass-card-3d" data-tilt>
+              <div class="glass-sheen"></div>
+              <div class="profile-frame">
+                <img src="./profile.jpg" alt="Balu Profile Photo" class="profile-img">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D Scroll Down Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Section">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">EXPLORE</span>
+      </a>
+    </section>
+
+    <!-- 2. About Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag glass-tag"><i class="fa-solid fa-terminal"></i> // 01. CYBER PROFILE</span>
+          <h2 class="section-title">Passionate About Building High-Quality Web Apps</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-info-card glass-card" data-tilt>
+            <div class="glass-sheen"></div>
+            <div class="card-corner-accent"></div>
+            <h3><span class="rainbow-text">Hi, I'm Balu!</span></h3>
+            <p>
+              I am a dedicated web developer focused on creating intuitive, fast, and visually captivating interfaces. I thrive on fusing clean code architecture with cutting-edge visual design like glassmorphism and 3D interactivity.
+            </p>
+            <p>
+              My toolkit spans HTML5, modern CSS3 (Flexbox &amp; Grid), JavaScript (ES6+), and responsive design systems. I design with precision using Space Grotesk typography for high-impact visual clarity.
+            </p>
+
+            <div class="info-list">
+              <div class="info-item">
+                <span class="info-label"><i class="fa-regular fa-id-badge"></i> Name:</span>
+                <span class="info-val">Balu</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fa-regular fa-envelope"></i> Email:</span>
+                <span class="info-val"><a href="mailto:balukuda4@gmail.com">balukuda4@gmail.com</a></span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fa-solid fa-phone"></i> Phone:</span>
+                <span class="info-val"><a href="tel:+916300328575">+91 6300328575</a></span>
+              </div>
+              <div class="info-item">
+                <span class="info-label"><i class="fa-solid fa-briefcase"></i> Role:</span>
+                <span class="info-val text-success">Web Developer &amp; UI Designer</span>
+              </div>
+            </div>
+
+            <div class="about-cta">
+              <button class="btn btn-primary glass-interactive" onclick="copyContactInfo()">
+                <i class="fa-regular fa-copy"></i>
+                <span>Copy Contact Details</span>
+                <div class="btn-shine"></div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Highlight 3D Glass Stat Counters -->
+          <div class="stats-cards-grid">
+            <div class="stat-card glass-card" data-tilt="">
+              <div class="glass-sheen"></div>
+              <div class="stat-icon-wrapper">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+              </div>
+              <h3 class="stat-number">100%</h3>
+              <p class="stat-title">Responsive Design</p>
+              <span class="stat-sub">Mobile, Tablet, Desktop</span>
+            </div>
+
+            <div class="stat-card glass-card" data-tilt="">
+              <div class="glass-sheen"></div>
+              <div class="stat-icon-wrapper cyan-accent">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3 class="stat-number">Clean</h3>
+              <p class="stat-title">Modern Codebase</p>
+              <span class="stat-sub">Semantic HTML &amp; Modular CSS</span>
+            </div>
+
+            <div class="stat-card glass-card" data-tilt>
+              <div class="glass-sheen"></div>
+              <div class="stat-icon-wrapper violet-accent">
+                <i class="fa-solid fa-cube"></i>
+              </div>
+              <h3 class="stat-number">3D UI</h3>
+              <p class="stat-title">Glassmorphism Aesthetic</p>
+              <span class="stat-sub">Depth, Glow &amp; Tilt</span>
+            </div>
+
+            <div class="stat-card glass-card" data-tilt>
+              <div class="glass-sheen"></div>
+              <div class="stat-icon-wrapper emerald-accent">
+                <i class="fa-solid fa-comments"></i>
+              </div>
+              <h3 class="stat-number">24/7</h3>
+              <p class="stat-title">Quick Response</p>
+              <span class="stat-sub">Email, Call &amp; WhatsApp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag glass-tag"><i class="fa-solid fa-microchip"></i> // 02. TECH MATRIX</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Category 1 -->
+          <div class="skill-category-card glass-card" data-tilt>
+            <div class="glass-sheen"></div>
+            <div class="category-header">
+              <div class="skill-icon-bubble">
+                <i class="fa-brands fa-html5"></i>
+              </div>
+              <div>
+                <h3>Frontend Development</h3>
+                <span class="category-sub">Clean Architecture</span>
+              </div>
+            </div>
+            <p>Crafting semantic, accessible, and fast web structures with Space Grotesk hierarchy.</p>
+            <ul class="skills-list">
+              <li>
+                <div class="skill-head"><span>HTML5 &amp; Semantic Elements</span><span class="percent-tag">95%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress" data-progress="95" style="width: 95%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-head"><span>CSS3 (Flexbox &amp; Grid)</span><span class="percent-tag">90%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress" data-progress="90" style="width: 90%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-head"><span>JavaScript (ES6+)</span><span class="percent-tag">85%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress" data-progress="85" style="width: 85%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-head"><span>Responsive Web Design</span><span class="percent-tag">95%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress" data-progress="95" style="width: 95%;"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Skill Category 2 -->
+          <div class="skill-category-card glass-card" data-tilt="">
+            <div class="glass-sheen"></div>
+            <div class="category-header">
+              <div class="skill-icon-bubble cyan-glow">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <div>
+                <h3>UI / UX &amp; 3D Animations</h3>
+                <span class="category-sub">Interactive Aesthetics</span>
+              </div>
+            </div>
+            <p>Designing engaging glassmorphic interfaces with smooth 3D interactive touches.</p>
+            <ul class="skills-list">
+              <li>
+                <div class="skill-head"><span>Glassmorphism Design</span><span class="percent-tag">95%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress cyan-fill" data-progress="95" style="width: 95%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-head"><span>3D CSS &amp; Canvas Animation</span><span class="percent-tag">88%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress cyan-fill" data-progress="88" style="width: 88%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-head"><span>Space Grotesk Typography</span><span class="percent-tag">92%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress cyan-fill" data-progress="92" style="width: 92%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-head"><span>Dark / Light Glass Theming</span><span class="percent-tag">95%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress cyan-fill" data-progress="95" style="width: 95%;"></div></div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Skill Category 3 -->
+          <div class="skill-category-card glass-card" data-tilt="">
+            <div class="glass-sheen"></div>
+            <div class="category-header">
+              <div class="skill-icon-bubble violet-glow">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+              </div>
+              <div>
+                <h3>Tools &amp; Best Practices</h3>
+                <span class="category-sub">Production Ready</span>
+              </div>
+            </div>
+            <p>Workflows and developer tooling ensuring maintainability and high-speed delivery.</p>
+            <ul class="skills-list">
+              <li>
+                <div class="skill-head"><span>Git &amp; GitHub Workflow</span><span class="percent-tag">85%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress violet-fill" data-progress="85" style="width: 85%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-head"><span>VS Code &amp; DevTools</span><span class="percent-tag">90%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress violet-fill" data-progress="90" style="width: 90%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-head"><span>DOM &amp; Event Manipulation</span><span class="percent-tag">88%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress violet-fill" data-progress="88" style="width: 88%;"></div></div>
+              </li>
+              <li>
+                <div class="skill-head"><span>Performance Optimization</span><span class="percent-tag">85%</span></div>
+                <div class="progress-bar glass-bar"><div class="progress violet-fill" data-progress="85" style="width: 85%;"></div></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag glass-tag"><i class="fa-solid fa-shapes"></i> // 03. SYSTEM SHOWCASE</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card" data-tilt="">
+            <div class="glass-sheen"></div>
+            <div class="project-img-box">
+              <div class="project-overlay-badge glass-pill">HTML • CSS • JS</div>
+              <div class="project-3d-scene">
+                <div class="cube-3d">
+                  <div class="cube-face front"><i class="fa-solid fa-laptop-code"></i></div>
+                  <div class="cube-face back"><i class="fa-solid fa-code"></i></div>
+                  <div class="cube-face right"><i class="fa-solid fa-terminal"></i></div>
+                  <div class="cube-face left"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                  <div class="cube-face top"><i class="fa-solid fa-layer-group"></i></div>
+                  <div class="cube-face bottom"><i class="fa-solid fa-globe"></i></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Glassmorphic 3D Portfolio</h3>
+              <p class="project-desc">
+                An ultra-modern portfolio experience built with frosted glassmorphism, native 3D canvas mesh, 3D card tilts, and Space Grotesk typography.
+              </p>
+              <div class="project-tags">
+                <span class="glass-tag-sm">Glassmorphism</span>
+                <span class="glass-tag-sm">3D Canvas</span>
+                <span class="glass-tag-sm">Space Grotesk</span>
+              </div>
+              <div class="project-links">
+                <a href="#home" class="project-link glass-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                <a href="#about" class="project-link secondary glass-link"><i class="fa-solid fa-circle-info"></i> Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card" data-tilt="">
+            <div class="glass-sheen"></div>
+            <div class="project-img-box color-cyan">
+              <div class="project-overlay-badge glass-pill">Interactive Web</div>
+              <div class="project-3d-scene">
+                <div class="project-floating-icon cyan-mesh">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+                <div class="orbit-particle p1"></div>
+                <div class="orbit-particle p2"></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">E-Commerce Product Explorer</h3>
+              <p class="project-desc">
+                Responsive product catalog with filtering, smooth hover 3D animations, and intuitive frosted glass cart drawer design.
+              </p>
+              <div class="project-tags">
+                <span class="glass-tag-sm">JavaScript ES6</span>
+                <span class="glass-tag-sm">CSS Grid &amp; Glass</span>
+                <span class="glass-tag-sm">Interactive UI</span>
+              </div>
+              <div class="project-links">
+                <a href="#contact" class="project-link glass-link"><i class="fa-solid fa-envelope"></i> Inquire Project</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card" data-tilt="">
+            <div class="glass-sheen"></div>
+            <div class="project-img-box color-violet">
+              <div class="project-overlay-badge glass-pill">Productivity App</div>
+              <div class="project-3d-scene">
+                <div class="project-floating-icon violet-mesh">
+                  <i class="fa-solid fa-list-check"></i>
+                </div>
+                <div class="orbit-particle p1"></div>
+                <div class="orbit-particle p3"></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Smart Task Manager</h3>
+              <p class="project-desc">
+                Interactive productivity organizer featuring local storage persistence, priority filters, and clean status controls with glass UI styling.
+              </p>
+              <div class="project-tags">
+                <span class="glass-tag-sm">ES6+ Modules</span>
+                <span class="glass-tag-sm">LocalStorage</span>
+                <span class="glass-tag-sm">Glass Theming</span>
+              </div>
+              <div class="project-links">
+                <a href="#contact" class="project-link glass-link"><i class="fa-solid fa-envelope"></i> Inquire Project</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag glass-tag"><i class="fa-solid fa-satellite-dish"></i> // 04. COMMS CHANNEL</span>
+          <h2 class="section-title">Get In Touch With Balu</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Cards -->
+          <div class="contact-cards-container">
+            <!-- Email -->
+            <div class="contact-card glass-card" data-tilt="">
+              <div class="glass-sheen"></div>
+              <div class="contact-card-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-card-details">
+                <span class="contact-type">Direct Email</span>
+                <a href="mailto:balukuda4@gmail.com" class="contact-val">balukuda4@gmail.com</a>
+              </div>
+              <button class="copy-btn glass-btn" onclick="copyText('balukuda4@gmail.com', 'Email copied to clipboard!')" title="Copy Email">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-card glass-card" data-tilt="">
+              <div class="glass-sheen"></div>
+              <div class="contact-card-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-card-details">
+                <span class="contact-type">Phone / Mobile</span>
+                <a href="tel:+916300328575" class="contact-val">+91 6300328575</a>
+              </div>
+              <button class="copy-btn glass-btn" onclick="copyText('6300328575', 'Phone number copied to clipboard!')" title="Copy Phone">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="contact-card whatsapp-highlight glass-card" data-tilt="">
+              <div class="glass-sheen"></div>
+              <div class="contact-card-icon whatsapp-icon">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div class="contact-card-details">
+                <span class="contact-type">WhatsApp Chat</span>
+                <span class="contact-val">+91 6300328575</span>
+              </div>
+              <a href="https://wa.me/916300328575?text=Hi%20Balu,%20I%20would%20like%20to%20collaborate%20with%20you!" target="_blank" rel="noopener noreferrer" class="whatsapp-btn glass-btn" title="Open WhatsApp Chat">
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <!-- GitHub -->
+            <div class="contact-card glass-card" data-tilt="">
+              <div class="glass-sheen"></div>
+              <div class="contact-card-icon github-icon">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div class="contact-card-details">
+                <span class="contact-type">GitHub Profile</span>
+                <a href="https://github.com/balukuda" target="_blank" rel="noopener noreferrer" class="contact-val">github.com/balukuda</a>
+              </div>
+              <a href="https://github.com/balukuda" target="_blank" rel="noopener noreferrer" class="copy-btn glass-btn" title="Visit Balu's GitHub">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="contact-card glass-card" data-tilt="">
+              <div class="glass-sheen"></div>
+              <div class="contact-card-icon linkedin-icon">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div class="contact-card-details">
+                <span class="contact-type">LinkedIn Profile</span>
+                <a href="https://www.linkedin.com/in/balu-kuda-334273451/" target="_blank" rel="noopener noreferrer" class="contact-val">linkedin.com/in/balu-kuda</a>
+              </div>
+              <a href="https://www.linkedin.com/in/balu-kuda-334273451/" target="_blank" rel="noopener noreferrer" class="copy-btn glass-btn" title="Visit Balu's LinkedIn">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-card location-card glass-card" data-tilt="">
+              <div class="glass-sheen"></div>
+              <div class="contact-card-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="contact-card-details">
+                <span class="contact-type">Location &amp; Availability</span>
+                <span class="contact-val">Visakhapatnam, Andhra Pradesh</span>
+                <span class="contact-subval" style="display: block; font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted); margin-top: 3px;">Available Worldwide Remotely</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-card glass-card" data-tilt="">
+            <div class="glass-sheen"></div>
+            <h3>Send a Message</h3>
+            <p>Interested in working together or have a question? Leave a message below:</p>
+
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <div class="input-wrapper glass-input-wrapper">
+                  <i class="fa-regular fa-user"></i>
+                  <input type="text" id="name" name="name" placeholder="Enter your name" required="">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <div class="input-wrapper glass-input-wrapper">
+                  <i class="fa-regular fa-envelope"></i>
+                  <input type="email" id="email" name="email" placeholder="example@gmail.com" required="">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <div class="input-wrapper glass-input-wrapper">
+                  <i class="fa-solid fa-tag"></i>
+                  <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Hiring" required="">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <div class="input-wrapper textarea-wrapper glass-input-wrapper">
+                  <i class="fa-regular fa-message"></i>
+                  <textarea id="message" name="message" rows="4" placeholder="Hi Balu, let's build something awesome..." required=""></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block glass-interactive" id="submit-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Send Message</span>
+                <div class="btn-shine"></div>
+              </button>
+            </form>
+
+            <div id="form-status" class="form-status"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer glass-footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <a href="#home" class="logo">
+          <span class="logo-bracket">&lt;</span><span class="logo-name">Balu</span><span class="logo-bracket">/&gt;</span>
+        </a>
+        <p>Glassmorphic 3D web experiences with Space Grotesk typography.</p>
+      </div>
+
+      <div class="footer-center">
+        <p>© <span id="current-year">2026</span> Balu. All Rights Reserved.</p>
+        <p class="footer-subtext">
+          <a href="mailto:balukuda4@gmail.com">balukuda4@gmail.com</a> | 
+          <a href="tel:+916300328575">+91 6300328575</a> | 
+          <a href="https://github.com/balukuda" target="_blank" rel="noopener noreferrer">GitHub</a> | 
+          <a href="https://www.linkedin.com/in/balu-kuda-334273451/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
+      </div>
+
+      <div class="footer-right">
+        <a href="#home" class="back-to-top glass-btn" id="back-to-top" title="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Popup -->
+  <div id="toast" class="toast glass-card" role="alert" aria-live="assertive"></div>
+
+  <!-- JavaScript File -->
+  <script src="./script.js"></script>
+</body>
+</html>
